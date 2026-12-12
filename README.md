@@ -2,7 +2,7 @@
 
 **Electrical Engineering BS/MS Student | FPGA & RTL Design | Digital Hardware**
 
-Rochester Institute of Technology (RIT)
+Rochester Institute of Technology (RIT) · Expected December 2028 · GPA: 3.74/4.00
 
 I am an electrical engineering student interested in designing, implementing, and verifying digital hardware. My experience spans FPGA development, RTL design, embedded systems, and printed circuit board design, with a growing focus on processor microarchitecture and hardware acceleration.
 
@@ -10,8 +10,9 @@ I am an electrical engineering student interested in designing, implementing, an
 
 | Organization | Role |
 | --- | --- |
-| SRC, Inc. | Digital Hardware Design Intern |
+| SRC, Inc. | Digital Hardware Engineer Intern |
 | Lockheed Martin | Field Engineering Intern |
+| Rochester Institute of Technology | Digital Systems II Teaching Assistant |
 
 ## Technical Skills
 
@@ -27,11 +28,12 @@ I am an electrical engineering student interested in designing, implementing, an
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| RISC Processor | Processor datapath and control logic | Completed academic project |
+| 8-bit Multicycle RISC Processor | Verilog, 16-instruction ISA, custom ALU and multicycle control; FPGA multiplication demo | Completed academic project |
+| Signed Sequential & Pipelined Multipliers | Sequential and six-stage pipelined datapaths; simulation and FPGA testing | Completed academic project |
 | Gambit LED Playing Card | Custom PCB, LED array and power regulation | Working prototype |
 | Bit-Serial Adder/Subtractor | FSM design and FPGA hardware verification | Completed |
 | RIT EVT Wireless TPMS | Compact Bluetooth sensor PCB and low-power design | Team design; estimated 150-day battery life at 1 Hz |
-| FPGA SUR Transient Detection | Scientific algorithm hardware acceleration | In progress; research publication review required |
+| FPGA SUR Transient Detection | Synthesizable VHDL residual, transient and saturation detection modules | In progress; integration and verification pending |
 | FPGA Radar Detector | RF interfacing and digital signal processing | In progress |
 | Semi-Autonomous Robot Dog | CAD, 3D printing and mechatronics | Mechanical prototype; controls pending |
 
