@@ -6,14 +6,16 @@ Rochester Institute of Technology (RIT) · Expected December 2028 · GPA: 3.74/4
 
 I am an electrical engineering student interested in designing, implementing, and verifying digital hardware. My experience spans FPGA development, RTL design, embedded systems, and printed circuit board design, with a growing focus on processor microarchitecture and hardware acceleration.
 
+[Portfolio](https://alex1735.github.io/) · [LinkedIn](https://www.linkedin.com/in/alexander-solek-59a72b324) · [Email](mailto:aas5160@g.rit.edu)
+
 ## Engineering Experience
 
 | Organization | Role | Location | Dates |
 | --- | --- | --- | --- |
 | Lockheed Martin | Incoming FPGA Design Engineering Intern (ASIC & FPGA team) | Owego, NY | Summer 2027 |
-| SRC, Inc. | Digital Hardware Engineer Intern | Syracuse, NY | Fall 2026 |
-| Lockheed Martin | Field Engineering Intern | Groton, CT | Summer 2026 |
-| Rochester Institute of Technology | Digital Systems II Teaching Assistant | Rochester, NY | Spring 2026 |
+| SRC, Inc. | Digital Hardware Engineer Intern | Syracuse, NY | Aug – Dec 2026 |
+| Lockheed Martin | Field Engineering Intern | Groton, CT | May – Aug 2026 |
+| Rochester Institute of Technology | Digital Systems II Teaching Assistant | Rochester, NY | Jan – May 2026 |
 
 ## Technical Skills
 
