@@ -10,6 +10,7 @@ I am an electrical engineering student interested in designing, implementing, an
 
 | Organization | Role |
 | --- | --- |
+| Lockheed Martin (Owego, NY) | Incoming FPGA Design Engineering Intern — Summer 2027, ASIC & FPGA team |
 | SRC, Inc. | Digital Hardware Engineer Intern |
 | Lockheed Martin | Field Engineering Intern |
 | Rochester Institute of Technology | Digital Systems II Teaching Assistant |
