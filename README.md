@@ -8,12 +8,12 @@ I am an electrical engineering student interested in designing, implementing, an
 
 ## Engineering Experience
 
-| Organization | Role |
-| --- | --- |
-| Lockheed Martin (Owego, NY) | Incoming FPGA Design Engineering Intern — Summer 2027, ASIC & FPGA team |
-| SRC, Inc. | Digital Hardware Engineer Intern |
-| Lockheed Martin | Field Engineering Intern |
-| Rochester Institute of Technology | Digital Systems II Teaching Assistant |
+| Organization | Role | Location | Dates |
+| --- | --- | --- | --- |
+| Lockheed Martin | Incoming FPGA Design Engineering Intern (ASIC & FPGA team) | Owego, NY | Summer 2027 |
+| SRC, Inc. | Digital Hardware Engineer Intern | Syracuse, NY | Fall 2026 |
+| Lockheed Martin | Field Engineering Intern | Groton, CT | Summer 2026 |
+| Rochester Institute of Technology | Digital Systems II Teaching Assistant | Rochester, NY | Spring 2026 |
 
 ## Technical Skills
 
@@ -29,9 +29,9 @@ I am an electrical engineering student interested in designing, implementing, an
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| 8-bit Multicycle RISC Processor | Verilog, 16-instruction ISA, custom ALU and multicycle control; FPGA multiplication demo | Completed academic project |
-| Signed Sequential & Pipelined Multipliers | Sequential and six-stage pipelined datapaths; simulation and FPGA testing | Completed academic project |
-| Gambit LED Playing Card | Custom PCB, LED array and power regulation | Working prototype |
+| [8-bit Multicycle RISC Processor](https://alex1735.github.io/projects/risc-processor.html) | Verilog, 16-instruction ISA, custom ALU and multicycle control; FPGA multiplication demo | Completed academic project |
+| [Signed Sequential & Pipelined Multipliers](https://alex1735.github.io/projects/signed-multipliers.html) | Sequential and six-stage pipelined datapaths; simulation and FPGA testing | Completed academic project |
+| Gambit LED Playing Card | Custom PCB, LED array and power regulation | Completed |
 | Bit-Serial Adder/Subtractor | FSM design and FPGA hardware verification | Completed |
 | RIT EVT Wireless TPMS | Compact Bluetooth sensor PCB and low-power design | Team design; estimated 150-day battery life at 1 Hz |
 | FPGA SUR Transient Detection | Synthesizable VHDL residual, transient and saturation detection modules | In progress; integration and verification pending |
@@ -47,7 +47,7 @@ I am an electrical engineering student interested in designing, implementing, an
 
 RISC-V processor, grille-emblem prototype and camera-based driving research (concept only).
 
-Explore [my engineering portfolio repository](https://github.com/Alex1735/Alex1735.github.io) for project descriptions and original build photography. Project-specific source code and verification results will be added where appropriate and permitted.
+Explore [my engineering portfolio website](https://alex1735.github.io/) for project case studies, engineering results and original build photography. Project-specific source code and verification results will be added where appropriate and permitted.
 
 ## Areas of Interest
 
@@ -59,4 +59,4 @@ Explore [my engineering portfolio repository](https://github.com/Alex1735/Alex17
 
 ---
 
-This portfolio documents my independent engineering work and learning. Project status reflects actual development progress.
+I share my engineering work, design decisions and lessons learned while keeping restricted course, team and research materials private.
